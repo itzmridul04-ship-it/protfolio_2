@@ -1,0 +1,123 @@
+{
+  "profile": {
+    "name": "Md. Minhazul Islam Minas",
+    "nick": "Mridul",
+    "roles": ["Student", "Developer", "AI Enthusiast"],
+    "availability": "Available for Freelance & Internship",
+    "intro": "I’m a Computer Science and Technology diploma student interested in web development, app development, AI automation and workflow solutions.",
+    "about": "I enjoy building practical software and automations that save time. I work with web technologies and automation tools, and I keep growing my problem-solving skills alongside my diploma studies.",
+    "facts": [
+      "Coding level: Intermediate (self-assessed)",
+      "Languages: Bangla, English (developing fluency)",
+      "Based in Dinajpur, Bangladesh (UTC+6)"
+    ],
+    "photo": "/images/uploads/mridul-photo.jpg"
+  },
+  "show": {
+    "availability": true,
+    "learning": true,
+    "about": true,
+    "skills": true,
+    "projects": true,
+    "articles": true,
+    "gallery": true,
+    "certs": true,
+    "testimonials": true,
+    "education": true,
+    "open": true,
+    "contact": true
+  },
+  "learning": ["Flutter", "Data Structures & Algorithms", "Competitive Programming"],
+  "skills": [
+    {
+      "title": "Programming & Web",
+      "items": ["HTML", "CSS", "JavaScript", "Python", "Java", "PHP", "Rust"]
+    },
+    {
+      "title": "AI & Automation",
+      "items": ["AI Automation", "n8n", "GoHighLevel", "API Integration", "Email Automation", "Workflow Design", "AI Integration", "AI-Assisted Development"]
+    },
+    {
+      "title": "App Development",
+      "items": ["Android App Development", "Flutter", "Android Studio"]
+    },
+    {
+      "title": "Other",
+      "items": ["Video Editing", "Digital Marketing (Intermediate)"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Restaurant Management Web App",
+      "status": "Details being added",
+      "text": "A web app for running a restaurant. Features:",
+      "features": ["Online food ordering", "Restaurant menu", "Table booking", "Admin dashboard", "Order management", "Customer management", "Payment system"],
+      "tech": ["HTML", "CSS", "JavaScript", "PHP"],
+      "demo": "",
+      "code": "",
+      "image": "",
+      "hidden": false
+    },
+    {
+      "title": "Email Automation System",
+      "status": "Details being added",
+      "text": "Email automation areas:",
+      "features": ["Gmail automation", "Automated email replies", "Bulk email campaigns", "AI-based email assistant", "Email notifications"],
+      "tech": [],
+      "demo": "",
+      "code": "",
+      "image": "",
+      "hidden": false
+    },
+    {
+      "title": "AI Automation Workflow",
+      "status": "Details being added",
+      "text": "Workflow details, tools and results will be added here.",
+      "features": [],
+      "tech": [],
+      "demo": "",
+      "code": "",
+      "image": "",
+      "hidden": false
+    }
+  ],
+  "articles": [],
+  "gallery": [],
+  "certs": [],
+  "testimonials": [],
+  "seo": {
+    "title": "Md. Minhazul Islam Minas (Mridul) – Student, Developer & AI Enthusiast",
+    "desc": "Portfolio of Mridul: web development, AI automation and workflow solutions. Available for freelance and internship."
+  },
+  "education": {
+    "degree": "Diploma in Engineering, Computer Science and Technology",
+    "school": "Dinajpur Polytechnic Institute · 4th semester"
+  },
+  "goals": ["Data Structures & Algorithms", "Competitive Programming", "Stronger problem-solving"],
+  "startup": "I plan to launch an AI automation startup in the near future. Details will be shared when ready.",
+  "open": [
+    {
+      "t": "Freelance projects",
+      "d": "Websites, automations and workflow setups."
+    },
+    {
+      "t": "Internships",
+      "d": "Hands-on roles in web development or AI automation."
+    }
+  ],
+  "contact": {
+    "email": "itzmridul04@gmail.com",
+    "whatsapp": "8801620157425",
+    "showEmail": true,
+    "showWa": true,
+    "location": "Dinajpur, Bangladesh · UTC+6",
+    "cv": "",
+    "links": {
+      "LinkedIn": "",
+      "GitHub": "",
+      "Facebook": "https://www.facebook.com/share/1FZNXSQnGg/",
+      "Fiverr": "",
+      "Upwork": ""
+    }
+  }
+}
