@@ -1,0 +1,151 @@
+backend:
+  name: github
+  repo: itzmridul04-ship-it/protfolio_2
+  branch: main
+
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: site
+    label: My Portfolio
+    files:
+      - name: site
+        label: All site content
+        file: content/site.json
+        format: json
+        fields:
+          - label: Profile
+            name: profile
+            widget: object
+            fields:
+              - {label: Full name, name: name, widget: string}
+              - {label: Nickname, name: nick, widget: string, required: false}
+              - {label: Typing roles, name: roles, widget: list}
+              - {label: Availability badge text, name: availability, widget: string, required: false}
+              - {label: Intro (top of page), name: intro, widget: text}
+              - {label: About text, name: about, widget: text}
+              - {label: Quick facts, name: facts, widget: list, required: false}
+              - {label: Profile photo, name: photo, widget: image, required: false}
+          - label: Show or hide parts of the site
+            name: show
+            widget: object
+            fields:
+              - {label: Availability badge, name: availability, widget: boolean, default: true}
+              - {label: Currently learning strip, name: learning, widget: boolean, default: true}
+              - {label: About, name: about, widget: boolean, default: true}
+              - {label: Skills, name: skills, widget: boolean, default: true}
+              - {label: Projects, name: projects, widget: boolean, default: true}
+              - {label: Articles, name: articles, widget: boolean, default: true}
+              - {label: Gallery, name: gallery, widget: boolean, default: true}
+              - {label: Certificates, name: certs, widget: boolean, default: true}
+              - {label: Testimonials, name: testimonials, widget: boolean, default: true}
+              - {label: Education, name: education, widget: boolean, default: true}
+              - {label: Open to, name: open, widget: boolean, default: true}
+              - {label: Contact, name: contact, widget: boolean, default: true}
+          - {label: Currently learning, name: learning, widget: list, required: false}
+          - label: Skills
+            name: skills
+            widget: list
+            required: false
+            fields:
+              - {label: Group name, name: title, widget: string}
+              - {label: Skills, name: items, widget: list}
+          - label: Projects
+            name: projects
+            widget: list
+            required: false
+            summary: "{{fields.title}}"
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Status label, name: status, widget: string, required: false}
+              - {label: Description, name: text, widget: text, required: false}
+              - {label: Features, name: features, widget: list, required: false}
+              - {label: Technologies, name: tech, widget: list, required: false}
+              - {label: Live demo link, name: demo, widget: string, required: false}
+              - {label: Source code link, name: code, widget: string, required: false}
+              - {label: Image, name: image, widget: image, required: false}
+              - {label: Hide on site, name: hidden, widget: boolean, default: false}
+          - label: Articles
+            name: articles
+            widget: list
+            required: false
+            summary: "{{fields.title}}"
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Date, name: date, widget: string, required: false}
+              - {label: Article text, name: text, widget: text}
+              - {label: Cover image, name: image, widget: image, required: false}
+              - {label: Hide on site, name: hidden, widget: boolean, default: false}
+          - label: Gallery
+            name: gallery
+            widget: list
+            required: false
+            summary: "{{fields.caption}}"
+            fields:
+              - {label: Photo, name: image, widget: image}
+              - {label: Caption, name: caption, widget: string, required: false}
+              - {label: Hide on site, name: hidden, widget: boolean, default: false}
+          - label: Certificates (only real ones)
+            name: certs
+            widget: list
+            required: false
+            summary: "{{fields.title}}"
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Issued by, name: issuer, widget: string, required: false}
+              - {label: Date, name: date, widget: string, required: false}
+              - {label: Verify link, name: link, widget: string, required: false}
+              - {label: Image, name: image, widget: image, required: false}
+              - {label: Hide on site, name: hidden, widget: boolean, default: false}
+          - label: Testimonials (only real feedback)
+            name: testimonials
+            widget: list
+            required: false
+            summary: "{{fields.name}}"
+            fields:
+              - {label: Name, name: name, widget: string}
+              - {label: Role or company, name: role, widget: string, required: false}
+              - {label: Feedback, name: text, widget: text}
+              - {label: Hide on site, name: hidden, widget: boolean, default: false}
+          - label: Education
+            name: education
+            widget: object
+            fields:
+              - {label: Degree, name: degree, widget: string}
+              - {label: School and semester, name: school, widget: string}
+          - {label: Learning goals, name: goals, widget: list, required: false}
+          - {label: Next step / startup text, name: startup, widget: text, required: false}
+          - label: What I am open to
+            name: open
+            widget: list
+            required: false
+            summary: "{{fields.t}}"
+            fields:
+              - {label: Title, name: t, widget: string}
+              - {label: Description, name: d, widget: text, required: false}
+          - label: Contact
+            name: contact
+            widget: object
+            fields:
+              - {label: Email, name: email, widget: string}
+              - {label: Show email button, name: showEmail, widget: boolean, default: true}
+              - {label: WhatsApp number (country code, digits only), name: whatsapp, widget: string, required: false}
+              - {label: Show WhatsApp button, name: showWa, widget: boolean, default: true}
+              - {label: Location text, name: location, widget: string, required: false}
+              - {label: CV file link, name: cv, widget: string, required: false}
+              - label: Social links (leave empty to hide)
+                name: links
+                widget: object
+                fields:
+                  - {label: LinkedIn, name: LinkedIn, widget: string, required: false}
+                  - {label: GitHub, name: GitHub, widget: string, required: false}
+                  - {label: Facebook, name: Facebook, widget: string, required: false}
+                  - {label: Fiverr, name: Fiverr, widget: string, required: false}
+                  - {label: Upwork, name: Upwork, widget: string, required: false}
+          - label: Google / browser tab (SEO)
+            name: seo
+            widget: object
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Description, name: desc, widget: text}
